@@ -1,0 +1,17 @@
+# Compiled executables
+scheduler
+
+# Object files
+*.o
+
+# Output files
+output.txt
+
+# Archives
+*.tar.gz
+*.zip
+
+# Editor files
+*~
+*.swp
+.DS_Store
